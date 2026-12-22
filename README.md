@@ -74,6 +74,13 @@ Data prakiraan cuaca bersumber dari **Badan Meteorologi, Klimatologi, dan Geofis
 ## 👨‍💻 Author
 
 **Tantosu Teguh**
+*Dosen | Digital Product Creator | Coding 4 Kids Trainer*
+
+* **Threads**: [@kiai.teknologi](https://www.threads.com/@kiai.teknologi)
+* **Toko Digital**:
+  * [utas.me/teguhsutanto](https://utas.me/teguhsutanto)
+  * [lynk.id/alima](https://lynk.id/alima)
+
 
 ---
 
