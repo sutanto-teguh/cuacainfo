@@ -20,6 +20,7 @@ Dibuat oleh **Tantosu Teguh**.
 - **Tabel Prakiraan Per 3 Jam**: Daftar lengkap jadwal prakiraan cuaca yang mudah dibaca.
 - **Antarmuka Responsif (*Multi-threading*)**: Pengambilan data berjalan di *background thread* sehingga jendela aplikasi tidak *freeze* saat memuat data.
 - **Siap Dikemas ke `.exe`**: Dilengkapi skrip otomatis (`build_exe.bat`) untuk membuat file executable Windows tanpa perlu instalasi Python di komputer pengguna.
+<img width="825" height="590" alt="cuacarungkut" src="https://github.com/user-attachments/assets/3a81f25a-1193-440b-bab8-66af575613db" />
 
 ---
 
