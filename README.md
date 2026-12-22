@@ -28,7 +28,7 @@ Dibuat oleh **Tantosu Teguh**.
 ```text
 .
 ├── src/cuacagui.py   # Source code utama aplikasi GUI Python
-├── build_exe.bat             # Skrip otomatis build EXE untuk Windows
+├── buatexe.bat             # Skrip otomatis build EXE untuk Windows
 └── README.md                 # Dokumentasi proyek
 ```
 
